@@ -233,7 +233,7 @@ The download link at the top of this page always gives you the newest version.
 FrYiLoCo is built on [League Toolkit](https://github.com/LeagueToolkit)'s
 [LTK Manager](https://github.com/LeagueToolkit/ltk-manager) and is licensed under the
 [GNU General Public License v3.0 or later](LICENSE). The patcher components are covered by
-the [LTK Patcher License](LTK-PATCHER-LICENSE.md).
+the [LTK Patcher License](https://github.com/frilo369/FrYiLoCo-Releases/blob/7a0a8e88bd5ac7b4897fcb339fb48660ef6a4945/LTK-PATCHER-LICENSE.md).
 
 FrYiLoCo is not an official League Toolkit or Riot Games product, and is not endorsed by
 Riot Games.
